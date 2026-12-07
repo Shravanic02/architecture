@@ -1,0 +1,6 @@
+{
+  "name": "VELD & FORM — Architectural Objects & Modern Living",
+  "description": "Curated architectural home objects, sculptural lighting, hand-thrown stoneware ceramics, and tactile Belgian textiles crafted for contemporary interiors.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

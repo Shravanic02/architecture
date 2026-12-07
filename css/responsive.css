@@ -1,0 +1,142 @@
+/* ==========================================================================
+   VELD & FORM — Responsive Breakpoints
+   ========================================================================== */
+
+@media (max-width: 1140px) {
+  .category-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .product-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .footer-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .values-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 960px) {
+  .desktop-nav {
+    display: none;
+  }
+
+  .mobile-menu-toggle {
+    display: inline-flex;
+  }
+
+  .hero-grid,
+  .promo-banner,
+  .split-feature,
+  .pdp-layout,
+  .cart-layout,
+  .contact-grid,
+  .newsletter-box,
+  .reviews-grid,
+  .mission-grid,
+  .quick-view-grid {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+
+  .pdp-gallery,
+  .pdp-info,
+  .filter-sidebar,
+  .summary-panel {
+    position: static;
+  }
+
+  .shop-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .product-grid-3 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .benefits-grid,
+  .gallery-grid,
+  .stats-band {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 680px) {
+  .container {
+    padding-inline: 1rem;
+  }
+
+  .section {
+    padding-block: 3rem;
+  }
+
+  .section-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .header-inner {
+    gap: 0.75rem;
+    height: 60px;
+  }
+
+  .brand-wordmark {
+    font-size: 1.18rem;
+  }
+
+  .category-grid,
+  .product-grid,
+  .product-grid-3,
+  .gallery-grid,
+  .values-grid,
+  .form-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-metrics {
+    grid-template-columns: 1fr;
+    gap: 0.9rem;
+  }
+
+  .promo-banner-content,
+  .testimonial-slider,
+  .newsletter-box {
+    padding: 1.5rem;
+  }
+
+  .newsletter-form {
+    flex-direction: column;
+  }
+
+  .cart-item-row {
+    grid-template-columns: 84px 1fr;
+  }
+
+  .cart-item-actions {
+    grid-column: 1 / -1;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  .footer-grid {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+
+  .benefits-grid,
+  .stats-band {
+    grid-template-columns: 1fr;
+    gap: 1.25rem;
+  }
+
+  /* Keep quick actions visible on touch viewports */
+  .product-card-quick-actions {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

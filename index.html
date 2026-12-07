@@ -1,0 +1,455 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>VELD &amp; FORM — Architectural Objects, Lighting &amp; Modern Living</title>
+    <meta
+      name="description"
+      content="Discover VELD &amp; FORM: sculptural alabaster lighting, hand-thrown stoneware ceramics, solid European oak furniture, and Belgian linen textiles."
+    />
+    <link rel="canonical" href="https://veldandform.example.com/index.html" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="VELD &amp; FORM — Architectural Objects, Lighting &amp; Modern Living" />
+    <meta
+      property="og:description"
+      content="Sculptural lighting, stoneware ceramics, and architectural home objects crafted for enduring interiors."
+    />
+    <meta property="og:site_name" content="VELD &amp; FORM" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="VELD &amp; FORM — Architectural Objects &amp; Modern Living" />
+    <meta
+      name="twitter:description"
+      content="Curated architectural home objects, lighting, and tactile textiles."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/css/style.css" />
+    <link rel="stylesheet" href="/css/animations.css" />
+    <link rel="stylesheet" href="/css/responsive.css" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Store",
+        "name": "VELD & FORM",
+        "description": "Curated architectural home objects, sculptural lighting, hand-thrown stoneware ceramics, and tactile textiles.",
+        "email": "concierge@veldandform.com",
+        "telephone": "+1-212-555-0194",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "48 Crosby Street",
+          "addressLocality": "New York",
+          "addressRegion": "NY",
+          "postalCode": "10012",
+          "addressCountry": "US"
+        }
+      }
+    </script>
+  </head>
+  <body>
+    <div id="scroll-progress-bar" class="scroll-progress-bar" aria-hidden="true"></div>
+
+    <!-- 1. Announcement Bar -->
+    <div id="announcement-bar" class="announcement-bar" role="region" aria-label="Promotional announcement">
+      <div class="container announcement-inner">
+        <p class="announcement-text">
+          Complimentary express shipping on orders over $150 · Use code <strong>ATELIER10</strong> for 10% off your first order
+        </p>
+        <button type="button" id="announcement-close" class="announcement-close" aria-label="Dismiss announcement">&times;</button>
+      </div>
+    </div>
+
+    <!-- 2. Navigation Header -->
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="index.html" class="brand-wordmark" aria-label="VELD & FORM Home">
+          <svg class="brand-mark-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+            <rect x="2" y="2" width="20" height="20" />
+            <path d="M7 18L12 6L17 18" stroke="#1F3A34" />
+          </svg>
+          <span>VELD &amp; FORM</span>
+        </a>
+
+        <nav class="desktop-nav" aria-label="Primary navigation">
+          <a href="index.html" class="nav-link is-active">Home</a>
+          <a href="shop.html" class="nav-link">Shop</a>
+          <div class="nav-item">
+            <a href="shop.html#categories" class="nav-link" aria-haspopup="true">
+              <span>Categories</span>
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+            </a>
+            <div class="nav-dropdown" role="menu">
+              <a href="shop.html?category=Lighting" role="menuitem"><span>Lighting</span><span>02</span></a>
+              <a href="shop.html?category=Ceramics" role="menuitem"><span>Ceramics</span><span>02</span></a>
+              <a href="shop.html?category=Furniture" role="menuitem"><span>Furniture</span><span>03</span></a>
+              <a href="shop.html?category=Textiles" role="menuitem"><span>Textiles</span><span>02</span></a>
+              <a href="shop.html?category=Tableware" role="menuitem"><span>Tableware</span><span>03</span></a>
+            </div>
+          </div>
+          <a href="about.html" class="nav-link">About</a>
+          <a href="contact.html" class="nav-link">Contact</a>
+        </nav>
+
+        <div class="header-actions">
+          <button type="button" class="icon-action-btn js-open-search" aria-label="Search catalog">
+            <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+          </button>
+          <button type="button" class="icon-action-btn js-open-account" aria-label="Account and saved wishlist">
+            <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+          </button>
+          <button type="button" class="header-bag-btn js-open-cart" aria-label="Open shopping bag">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+            <span>Bag (<span class="js-bag-count tabular-nums">0</span>)</span>
+          </button>
+          <button type="button" class="mobile-menu-toggle js-open-mobile-menu" aria-label="Open menu">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <!-- 3. Hero Section -->
+      <section class="hero-section">
+        <div class="container hero-grid">
+          <div class="hero-copy animate-hero-copy">
+            <p class="eyebrow">Autumn Atelier Collection · Copenhagen &amp; New York</p>
+            <h1 class="hero-title">Architectural Objects for Quiet Living</h1>
+            <p class="hero-description">
+              Sculptural Spanish alabaster lighting, hand-thrown mineral stoneware, FSC European oak seating, and undyed Belgian textiles shaped for enduring contemporary interiors.
+            </p>
+            <div class="hero-cta-row">
+              <a href="shop.html" class="btn btn-primary">Shop Now</a>
+              <a href="#categories" class="btn btn-secondary">Explore Collection</a>
+            </div>
+            <div class="hero-metrics">
+              <div>
+                <div class="hero-metric-val tabular-nums">18</div>
+                <div class="hero-metric-label">Independent craft workshops</div>
+              </div>
+              <div>
+                <div class="hero-metric-val tabular-nums">30-Day</div>
+                <div class="hero-metric-label">Home studio trial &amp; returns</div>
+              </div>
+              <div>
+                <div class="hero-metric-val tabular-nums">100%</div>
+                <div class="hero-metric-label">Traceable raw stone &amp; timber</div>
+              </div>
+            </div>
+          </div>
+          <div class="hero-media-frame animate-hero-media">
+            <img
+              src="/assets/images/hero_architectural_living_1795262206907.jpg"
+              alt="Minimalist architectural living room featuring a carved Roman travertine coffee table, solid oak lounge chair, and brushed alabaster floor lamp"
+              loading="eager"
+            />
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. Shop by Categories -->
+      <section id="categories" class="section section-subtle">
+        <div class="container">
+          <div class="section-header reveal">
+            <div>
+              <p class="eyebrow">Departments</p>
+              <h2 class="section-title">Shop by Category</h2>
+            </div>
+            <a href="shop.html" class="text-link">View Full Catalog</a>
+          </div>
+          <div id="categories-grid" class="category-grid reveal-stagger"></div>
+        </div>
+      </section>
+
+      <!-- 5. Trending Products -->
+      <section class="section">
+        <div class="container">
+          <div class="section-header reveal">
+            <div>
+              <p class="eyebrow">Curated Highlights</p>
+              <h2 class="section-title">Trending Objects</h2>
+              <p class="section-subtitle">
+                Most specified pieces by residential architects and interior stylists this season.
+              </p>
+            </div>
+            <a href="shop.html?sort=featured" class="text-link">Explore All</a>
+          </div>
+          <div id="trending-products-grid" class="product-grid reveal-stagger"></div>
+        </div>
+      </section>
+
+      <!-- 6. Promotional Banner -->
+      <section class="section-tight">
+        <div class="container">
+          <div class="promo-banner reveal">
+            <div class="promo-banner-media">
+              <img
+                src="/assets/images/promo_atelier_lighting_1795262205563.jpg"
+                alt="Matched pair of chiseled alabaster table lamps illuminated on a smoked European oak console"
+                loading="lazy"
+              />
+            </div>
+            <div class="promo-banner-content">
+              <p class="eyebrow">Seasonal Lighting Edit</p>
+              <h2 class="promo-banner-title">Save 20% on Matched Alabaster Lamp Pairings</h2>
+              <p class="promo-banner-text">
+                Cut from sequential blocks of Aragón stone for balanced veining across credenzas and bedside tables. Limited autumn allocation now open.
+              </p>
+              <a href="product-details.html?slug=atelier-carved-alabaster-lamp-pair" class="btn btn-light">Shop the Pairing</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 7. Best Sellers -->
+      <section class="section">
+        <div class="container">
+          <div class="section-header reveal">
+            <div>
+              <p class="eyebrow">Collector Favorites</p>
+              <h2 class="section-title">Best Sellers</h2>
+              <p class="section-subtitle">
+                Foundational objects defined by honest weight, enduring joinery, and quiet utility.
+              </p>
+            </div>
+            <a href="shop.html?sort=bestselling" class="text-link">View All Best Sellers</a>
+          </div>
+          <div id="bestsellers-products-grid" class="product-grid reveal-stagger"></div>
+        </div>
+      </section>
+
+      <!-- 8. Brand Benefits -->
+      <section class="section-tight section-subtle">
+        <div class="container">
+          <div class="benefits-grid reveal-stagger">
+            <div class="benefit-item">
+              <div class="benefit-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 18H3c-.6 0-1-.4-1-1V7c0-.6.4-1 1-1h10c.6 0 1 .4 1 1v11"/><path d="M14 9h4l4 4v4c0 .6-.4 1-1 1h-2"/><circle cx="7" cy="18" r="2"/><path d="M15 18H9"/><circle cx="17" cy="18" r="2"/></svg>
+              </div>
+              <h3 class="benefit-title">Complimentary Express Shipping</h3>
+              <p class="benefit-desc">Free insured courier shipping on all object orders above $150.</p>
+            </div>
+            <div class="benefit-item">
+              <div class="benefit-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect width="18" height="11" x="3" y="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+              </div>
+              <h3 class="benefit-title">Protected Checkout Flow</h3>
+              <p class="benefit-desc">Static demo storefront illustrating transparent pricing and instant receipts.</p>
+            </div>
+            <div class="benefit-item">
+              <div class="benefit-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/></svg>
+              </div>
+              <h3 class="benefit-title">30-Day Studio Trial</h3>
+              <p class="benefit-desc">Live with each piece in your natural light with effortless scheduled returns.</p>
+            </div>
+            <div class="benefit-item">
+              <div class="benefit-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10"/><path d="m9 12 2 2 4-4"/></svg>
+              </div>
+              <h3 class="benefit-title">Atelier Quality Assurance</h3>
+              <p class="benefit-desc">Every stone, oak, and ceramic piece is inspected prior to crating.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 9. Customer Testimonials -->
+      <section class="section">
+        <div class="container">
+          <div class="section-header reveal">
+            <div>
+              <p class="eyebrow">Client Specifications</p>
+              <h2 class="section-title">Trusted by Architects &amp; Collectors</h2>
+            </div>
+            <div class="testimonial-controls">
+              <button type="button" id="testimonial-prev" class="slider-btn" aria-label="Previous testimonial">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"><path d="m15 18-6-6 6-6"/></svg>
+              </button>
+              <div id="testimonials-dots" class="slider-dots" role="tablist" aria-label="Testimonial slides"></div>
+              <button type="button" id="testimonial-next" class="slider-btn" aria-label="Next testimonial">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"><path d="m9 18 6-6-6-6"/></svg>
+              </button>
+            </div>
+          </div>
+          <div id="testimonials-slider" class="testimonial-slider reveal">
+            <div id="testimonials-track" class="testimonial-track" aria-live="polite"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 10. Newsletter Subscription -->
+      <section class="section-tight">
+        <div class="container">
+          <div class="newsletter-box reveal">
+            <div>
+              <p class="eyebrow">Studio Dispatch</p>
+              <h2 class="section-title" style="font-size:clamp(1.65rem,2.6vw,2.2rem);">Receive Small-Batch Releases &amp; 10% Welcome</h2>
+              <p style="color:var(--text-secondary);font-size:0.9rem;margin-top:0.5rem;">
+                Monthly notes on kiln firings, material studies, and private showroom previews.
+              </p>
+            </div>
+            <div>
+              <form class="newsletter-form js-newsletter-form" novalidate>
+                <label for="home-newsletter-email" class="sr-only">Email address</label>
+                <input id="home-newsletter-email" type="email" class="input-field" placeholder="Enter your email address" required />
+                <button type="submit" class="btn btn-primary">Subscribe</button>
+              </form>
+              <div class="form-feedback js-newsletter-feedback" aria-live="polite"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 11. Instagram / Social Media Gallery -->
+      <section class="section">
+        <div class="container">
+          <div class="section-header reveal">
+            <div>
+              <p class="eyebrow">@veldandform</p>
+              <h2 class="section-title">In Situ — Studio &amp; Residences</h2>
+            </div>
+            <a href="about.html" class="text-link">Read Our Story</a>
+          </div>
+          <div id="studio-gallery-grid" class="gallery-grid reveal-stagger"></div>
+        </div>
+      </section>
+    </main>
+
+    <!-- 12. Footer -->
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div>
+            <div class="footer-brand">VELD &amp; FORM</div>
+            <p class="footer-desc">
+              Architectural home objects, lighting, and tactile materials conceived in Copenhagen and presented at 48 Crosby Street, New York.
+            </p>
+            <div class="footer-social" aria-label="Social media">
+              <a href="contact.html" aria-label="Instagram"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect width="20" height="20" x="2" y="2" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg></a>
+              <a href="contact.html" aria-label="Pinterest"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="10"/><path d="M8 20l4-9"/><path d="M10.7 14c.4 1.2 1.5 2 2.8 2 2.2 0 3.5-2 3.5-4.3 0-2.6-2-4.7-5-4.7-3.3 0-5.5 2.3-5.5 5 0 1.2.4 2.2 1.2 2.8"/></svg></a>
+              <a href="contact.html" aria-label="LinkedIn"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></svg></a>
+            </div>
+          </div>
+
+          <div>
+            <div class="footer-heading">Shop</div>
+            <ul class="footer-links">
+              <li><a href="shop.html">All Objects</a></li>
+              <li><a href="shop.html?category=Lighting">Lighting</a></li>
+              <li><a href="shop.html?category=Ceramics">Ceramics</a></li>
+              <li><a href="shop.html?category=Furniture">Furniture</a></li>
+              <li><a href="shop.html?category=Textiles">Textiles</a></li>
+              <li><a href="shop.html?category=Tableware">Tableware</a></li>
+            </ul>
+          </div>
+
+          <div>
+            <div class="footer-heading">Studio &amp; Support</div>
+            <ul class="footer-links">
+              <li><a href="about.html">About VELD &amp; FORM</a></li>
+              <li><a href="contact.html">Contact &amp; Showroom</a></li>
+              <li><a href="cart.html">Shopping Bag</a></li>
+              <li><a href="contact.html#faq">Shipping &amp; Returns FAQ</a></li>
+              <li><a href="product-details.html?slug=solis-alabaster-table-lamp">Featured Specification</a></li>
+            </ul>
+          </div>
+
+          <div>
+            <div class="footer-heading">Newsletter</div>
+            <p style="font-size:0.84rem;color:rgba(250,250,250,0.7);margin-bottom:0.85rem;">
+              Join our list for new studio editions. Code <strong>ATELIER10</strong> saves 10%.
+            </p>
+            <form class="js-newsletter-form" style="display:flex;gap:0.5rem;" novalidate>
+              <label for="footer-newsletter-email" class="sr-only">Email address</label>
+              <input id="footer-newsletter-email" type="email" class="input-field" placeholder="Email address" style="background:rgba(255,255,255,0.08);border-color:rgba(255,255,255,0.2);color:#FFFFFF;" required />
+              <button type="submit" class="btn btn-accent">Join</button>
+            </form>
+            <div class="form-feedback js-newsletter-feedback" style="color:rgba(250,250,250,0.85);" aria-live="polite"></div>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <span>&copy; 2026 VELD &amp; FORM Studio. Static E-Commerce Demonstration Template.</span>
+          <span>48 Crosby Street, New York · concierge@veldandform.com</span>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Global Overlays: Backdrop, Cart Drawer, Account Drawer, Mobile Drawer, Search Modal, Quick View Modal -->
+    <div id="global-backdrop" class="backdrop-overlay" aria-hidden="true"></div>
+
+    <aside id="cart-drawer" class="slide-drawer" role="dialog" aria-modal="true" aria-label="Shopping bag" aria-hidden="true">
+      <div class="drawer-header">
+        <h2 style="font-family:var(--font-serif);font-size:1.5rem;font-weight:500;">Shopping Bag (<span class="js-bag-count tabular-nums">0</span>)</h2>
+        <button type="button" class="icon-action-btn js-close-overlay" aria-label="Close shopping bag">&times;</button>
+      </div>
+      <div id="cart-drawer-body" class="drawer-body"></div>
+      <div id="cart-drawer-footer" class="drawer-footer"></div>
+    </aside>
+
+    <aside id="account-drawer" class="slide-drawer" role="dialog" aria-modal="true" aria-label="Collector account and wishlist" aria-hidden="true">
+      <div class="drawer-header">
+        <h2 style="font-family:var(--font-serif);font-size:1.5rem;font-weight:500;">Collector Account</h2>
+        <button type="button" class="icon-action-btn js-close-overlay" aria-label="Close account panel">&times;</button>
+      </div>
+      <div id="account-drawer-body" class="drawer-body"></div>
+      <div class="drawer-footer">
+        <a href="shop.html" class="btn btn-primary btn-full">Browse Full Catalog</a>
+      </div>
+    </aside>
+
+    <aside id="mobile-drawer" class="slide-drawer is-left" role="dialog" aria-modal="true" aria-label="Mobile navigation" aria-hidden="true">
+      <div class="drawer-header">
+        <span style="font-family:var(--font-serif);font-size:1.3rem;font-weight:600;letter-spacing:0.06em;">VELD &amp; FORM</span>
+        <button type="button" class="icon-action-btn js-close-overlay" aria-label="Close navigation menu">&times;</button>
+      </div>
+      <nav class="drawer-body" style="display:flex;flex-direction:column;gap:0.9rem;font-size:1.05rem;font-weight:500;">
+        <a href="index.html">Home</a>
+        <a href="shop.html">Shop All Objects</a>
+        <a href="shop.html?category=Lighting">Lighting</a>
+        <a href="shop.html?category=Ceramics">Ceramics</a>
+        <a href="shop.html?category=Furniture">Furniture</a>
+        <a href="shop.html?category=Textiles">Textiles</a>
+        <a href="shop.html?category=Tableware">Tableware</a>
+        <hr style="border:none;border-top:1px solid var(--border-hairline);margin:0.4rem 0;" />
+        <a href="about.html">About Us</a>
+        <a href="contact.html">Contact Us</a>
+        <a href="cart.html">Shopping Bag (<span class="js-bag-count tabular-nums">0</span>)</a>
+      </nav>
+    </aside>
+
+    <div id="search-modal" class="modal-dialog" role="dialog" aria-modal="true" aria-label="Search catalog" aria-hidden="true" style="padding:1.75rem;">
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:1rem;">
+        <h2 style="font-family:var(--font-serif);font-size:1.6rem;font-weight:500;">Search Catalog</h2>
+        <button type="button" class="icon-action-btn js-close-overlay" aria-label="Close search">&times;</button>
+      </div>
+      <form id="global-search-form" style="display:flex;gap:0.6rem;margin-bottom:1rem;">
+        <label for="global-search-input" class="sr-only">Search objects</label>
+        <input id="global-search-input" type="search" class="input-field" placeholder="Search lamps, travertine, oak chair, stoneware..." />
+        <button type="submit" class="btn btn-primary">Search</button>
+      </form>
+      <div id="global-search-results"></div>
+    </div>
+
+    <div id="quick-view-modal" class="modal-dialog" role="dialog" aria-modal="true" aria-label="Quick view product" aria-hidden="true" style="padding:1.75rem;">
+      <div style="display:flex;justify-content:flex-end;margin-bottom:0.5rem;">
+        <button type="button" class="icon-action-btn js-close-overlay" aria-label="Close quick view">&times;</button>
+      </div>
+      <div id="quick-view-body"></div>
+    </div>
+
+    <button type="button" id="back-to-top" class="back-to-top" aria-label="Back to top">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="m18 15-6-6-6 6"/></svg>
+    </button>
+
+    <script src="/js/products.js" defer></script>
+    <script src="/js/cart.js" defer></script>
+    <script src="/js/animations.js" defer></script>
+    <script src="/js/main.js" defer></script>
+  </body>
+</html>
